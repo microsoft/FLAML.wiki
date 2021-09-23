@@ -6,11 +6,14 @@
 > WARNING - Time taken to find the best model is 111% of the provided time budget and not all estimators' hyperparameter search converged. Consider increasing the time budget.
 2. set t2 as the time budget, and also set `early_stop=True`. If the early stopping is triggered, you will see a warning like
 > WARNING - All estimator hyperparameters local search has converged at least once, and the total search time exceeds 10 times the time taken to find the best model.
+
 > WARNING - Stopping search as early_stop is set to True.
 
 If you want to get a sense of how long is required to find the best model, you can use `max_iter=1` to perform one trial first. The message will be like:
 > INFO - iteration 0, current learner lgbm
+
 > INFO - Estimated sufficient time budget=145194s. Estimated necessary time budget=2118s.
+
 > INFO -  at 2.6s,  best lgbm's error=0.4459,       best lgbm's error=0.4459
 
 You will see that the time to finish the first and cheapest trial is 2.6 seconds. The estimated necessary time budget is 2118 seconds, and the estimated sufficient time budget is 145194 seconds. Note that this is only an estimated range to help you decide your budget. 
