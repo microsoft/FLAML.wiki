@@ -3,7 +3,7 @@
 * If you have an exact constraint for the total search time, set it as the time budget.
 * If you have flexible time constraints, for example, your desirable time budget is t1=60s, and the longest time budget you can tolerate is t2=3600s, you can try the following two ways:
 1. set t1 as the time budget, and check the message in the console log in the end. If the budget is too small, you will see a warning like 
-> WARNING - Time taken to find the best model is 111% of the provided time budget and not all estimators' hyperparameter search converged. Consider increasing the time budget.
+> WARNING - Time taken to find the best model is 91% of the provided time budget and not all estimators' hyperparameter search converged. Consider increasing the time budget.
 2. set t2 as the time budget, and also set `early_stop=True`. If the early stopping is triggered, you will see a warning like
 > WARNING - All estimator hyperparameters local search has converged at least once, and the total search time exceeds 10 times the time taken to find the best model.
 
