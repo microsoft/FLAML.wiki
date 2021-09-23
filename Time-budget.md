@@ -9,6 +9,7 @@
 
 > WARNING - Stopping search as early_stop is set to True.
 
+# How long is required to find the best model?
 If you want to get a sense of how long is required to find the best model, you can use `max_iter=1` to perform one trial first. The message will be like:
 > INFO - iteration 0, current learner lgbm
 
