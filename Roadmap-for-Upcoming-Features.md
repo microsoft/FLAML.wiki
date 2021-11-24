@@ -45,7 +45,7 @@ A better documentation website is work in progress.
 
 ## Decide how many labeled training examples are needed
 
-Asked in https://github.com/microsoft/FLAML/discussions/311. Related research:
+Asked in https://github.com/microsoft/FLAML/discussions/289#discussioncomment-1690433. Related research:
 
 * [ABC: Efficient Selection of Machine Learning Configuration on Large Dataset](https://www.microsoft.com/en-us/research/publication/efficient-identification-of-approximate-best-configuration-of-training-in-large-datasets/)
 * [Efficiently Approximating Selectivity Functions using Low Overhead Regression Models](https://www.microsoft.com/en-us/research/publication/efficiently-approximating-selectivity-functions-using-low-overhead-regression-models/)
