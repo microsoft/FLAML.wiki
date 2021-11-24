@@ -12,3 +12,7 @@ There is ongoing work to address these limitations.
 ## Prediction quality
 
 Requested in https://github.com/microsoft/FLAML/issues/214. Inactive.
+
+## R library
+
+Requested in https://github.com/microsoft/FLAML/issues/15. Inactive.
