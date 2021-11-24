@@ -1,4 +1,4 @@
-# Planned Features
+# Feature Requests
 
 ## Multi-modal model
 
