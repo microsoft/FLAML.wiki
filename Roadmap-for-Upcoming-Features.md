@@ -27,7 +27,7 @@ Right now the solution is to use a derived estimator. We can make it easier by a
 A recurring question is how to decide value of time_budget. For example,
 
 * https://github.com/microsoft/FLAML/issues/155.
-* https://github.com/microsoft/FLAML/discussions/289.
+* https://github.com/microsoft/FLAML/discussions/289#discussioncomment-1690433.
 
 Our current recommendation is at https://github.com/microsoft/FLAML/wiki/Time-budget. Any improvement on it will be beneficial to lots of users. It is a good research problem too.
 
