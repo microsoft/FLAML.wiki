@@ -8,3 +8,7 @@ Suggested in https://github.com/microsoft/FLAML/discussions/279. It'll be good t
 
 Requested in https://github.com/microsoft/FLAML/issues/204. Multivariate time series forecasting is enabled since v0.7 with some limitations.
 There is ongoing work to address these limitations.
+
+## Prediction quality
+
+Requested in https://github.com/microsoft/FLAML/issues/214. Inactive.
