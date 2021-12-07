@@ -94,3 +94,6 @@ https://github.com/microsoft/FLAML/issues/144. Inactive.
 ## ONNX/ONNXML export
 
 https://github.com/microsoft/FLAML/issues/20. Inactive.
+
+## Fair AutoML
+Integrate [Fair AutoML](https://arxiv.org/pdf/2111.06495.pdf).
