@@ -39,10 +39,6 @@ A good workitem for new contributors: https://github.com/microsoft/FLAML/issues/
 
 A simple feature to add. Good for new contributors: https://github.com/microsoft/FLAML/issues/58.
 
-## Better documentation
-
-A better documentation website is work in progress.
-
 ## Decide how many labeled training examples are needed
 
 Asked in https://github.com/microsoft/FLAML/discussions/289#discussioncomment-1690433. Related research:
