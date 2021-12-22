@@ -52,7 +52,7 @@ It will be a unique feature to integrate these techniques into FLAML. Inactive.
 
 Requested in https://github.com/microsoft/FLAML/issues/214. Inactive.
 
-A related discussion in https://github.com/microsoft/FLAML/discussions/351
+A related discussion in https://github.com/microsoft/FLAML/discussions/351.
 
 
 ## R library
