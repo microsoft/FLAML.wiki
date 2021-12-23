@@ -46,34 +46,29 @@ Asked in https://github.com/microsoft/FLAML/discussions/289#discussioncomment-16
 * [ABC: Efficient Selection of Machine Learning Configuration on Large Dataset](https://www.microsoft.com/en-us/research/publication/efficient-identification-of-approximate-best-configuration-of-training-in-large-datasets/)
 * [Efficiently Approximating Selectivity Functions using Low Overhead Regression Models](https://www.microsoft.com/en-us/research/publication/efficiently-approximating-selectivity-functions-using-low-overhead-regression-models/)
 
-It will be a unique feature to integrate these techniques into FLAML. Inactive.
+It will be a unique feature to integrate these techniques into FLAML. Help wanted.
 
 ## Prediction quality
 
-Requested in https://github.com/microsoft/FLAML/issues/214. Inactive.
+Requested in https://github.com/microsoft/FLAML/issues/214 and https://github.com/microsoft/FLAML/issues/355. Help wanted.
 
 A related discussion in https://github.com/microsoft/FLAML/discussions/351.
 
-
 ## R library
 
-Requested in https://github.com/microsoft/FLAML/issues/15. Inactive.
+Requested in https://github.com/microsoft/FLAML/issues/15. Help wanted.
 
 ## Imbalance
 
-Throw a warning and let the user know about class imbalance before training. If imbalance is detected, wrap the classifiers with BalancedBaggingClassifier etc. to overcome imbalance. Source: https://github.com/microsoft/FLAML/discussions/27. Inactive.
-
-## Set splitter for cross-validation
-
-https://github.com/microsoft/FLAML/issues/238. Inactive.
+Throw a warning and let the user know about class imbalance before training. If imbalance is detected, wrap the classifiers with BalancedBaggingClassifier etc. to overcome imbalance. Source: https://github.com/microsoft/FLAML/discussions/27. Help wanted.
 
 ## Feature Selection by FLAML
 
-https://github.com/microsoft/FLAML/issues/258. Inactive.
+https://github.com/microsoft/FLAML/issues/258. Help wanted.
 
 ## Support "groups" for catboost
 
-https://github.com/microsoft/FLAML/issues/304. Inactive.
+https://github.com/microsoft/FLAML/issues/304. Help wanted.
 
 ## Visualize feature importance, SHAP/LIME explanation, optimization history
 
