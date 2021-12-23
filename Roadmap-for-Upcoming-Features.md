@@ -75,7 +75,7 @@ https://github.com/microsoft/FLAML/issues/304. Help wanted.
 * https://github.com/microsoft/FLAML/issues/246.
 * https://github.com/microsoft/FLAML/issues/193.
 
-Though we have some partial solutions, there is room for improvement. Inactive.
+Though we have some partial solutions, there is room for improvement. Help wanted.
 
 ## Use early_stop_rounds
 
@@ -83,11 +83,11 @@ https://github.com/microsoft/FLAML/issues/172. We made some investigation about 
 
 ## Search space for CatBoost
 
-https://github.com/microsoft/FLAML/issues/144. Inactive.
+https://github.com/microsoft/FLAML/issues/144. Help wanted.
 
 ## ONNX/ONNXML export
 
-https://github.com/microsoft/FLAML/issues/20. Inactive.
+https://github.com/microsoft/FLAML/issues/20. Help wanted.
 
 ## Fair AutoML
 Integrate [Fair AutoML](https://arxiv.org/pdf/2111.06495.pdf).
