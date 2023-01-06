@@ -1,5 +1,9 @@
 # Feature Requests
 
+## Spark dataframe
+
+`flaml.automl` currently requires the data to be loaded in pandas dataframe or numpy. Supporting Spark dataframe will handle larger-than-memory datasets in `flaml.automl`. `flaml.tune` doesn't have limitation on the dataset size or format because it works with any user-defined training function.
+
 ## Multi-modal model
 
 Suggested in https://github.com/microsoft/FLAML/discussions/279. Suggestions about concrete use cases, estimators and hyperparameter search spaces are welcome.
