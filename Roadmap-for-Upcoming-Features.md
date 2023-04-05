@@ -1,6 +1,19 @@
-# Feature Requests
+# Generative AI
 
-## Spark dataframe
+This is the biggest area of focus for the current development.
+
+## Hyperparameter optimization and model selection for generation
+
+Support for GPT-4 and GPT-3.5 models is in preview in 1.2.0.
+
+## Autonomous AI
+
+Build a higher-level framework to automate AI functions in solving complex tasks.
+
+
+# Predictive Modeling
+
+## Spark dataframe (preview in 1.2.0)
 
 `flaml.automl` currently requires the data to be loaded in pandas dataframe or numpy. Supporting Spark dataframe will handle larger-than-memory datasets in `flaml.automl`. `flaml.tune` doesn't have limitation on the dataset size or format because it works with any user-defined training function.
 
@@ -14,8 +27,6 @@ Requested in https://github.com/microsoft/FLAML/issues/204.
 We currently support two types of multivariate time series forecasting.
 - [Forecast a single time series with exogenous variables](https://microsoft.github.io/FLAML/docs/Examples/AutoML-Time%20series%20forecast#multivariate-time-series-forecasting-with-exogenous-variables). Using statistics models or regressors.
 - [Forecast multiple time series with panel datasets](https://microsoft.github.io/FLAML/docs/Examples/AutoML-Time%20series%20forecast#forecasting-with-panel-datasets). Using deep neural networks.
-
-This is an important area under active development and contributions are highly valued.
 
 ## Improve efficiency for multi-tasking
 
@@ -85,6 +96,7 @@ https://github.com/microsoft/FLAML/issues/144. Help wanted.
 Help wanted.
 
 ## Fair AutoML
+
 Integrate [Fair AutoML](https://arxiv.org/pdf/2111.06495.pdf).
 
 
